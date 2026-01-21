@@ -1,0 +1,143 @@
+@import url(https://db.onlinewebfonts.com/c/7d460b18433753a097e5bc2bad7c8dd9?family=Norse+Bold);
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+}
+
+input,
+button,
+select,
+textarea {
+  font-family: inherit;
+}
+.main-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+.image-wrapper {
+  background: url(images/halie-west-25xggax4bSA-unsplash.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 50%;
+}
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 12rem;
+  background-color: rgba(0, 0, 0, 0.432);
+}
+.logo-container img {
+  width: 84px;
+}
+.logo-container h1 {
+  color: white;
+  font-family: 'Norse Bold', sans-serif;
+  font-size: 5rem;
+  margin-left: 10px;
+}
+/* form content */
+
+.form-wrapper {
+  display: flex;
+  align-items: left;
+  flex-direction: column;
+  margin: 5rem 0rem;
+  background-color: #f9fafb;
+}
+.form-wrapper > :not(form) {
+  padding: 40px;
+}
+.header-text {
+  align-items: center;
+  font-size: 16px;
+}
+.header-text h3:last-of-type {
+  margin-top: 1rem;
+}
+.header-text span {
+  font-style: italic;
+}
+
+/* form  */
+
+form {
+  padding: 40px;
+  background-color: #ffff;
+  box-shadow: rgba(33, 35, 38, 0.1) 0px 15px 10px -10px;
+}
+
+.form-groups {
+  display: grid;
+  gap: 2rem;
+  @media (width > 600px) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+h5 {
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+.form-group {
+  display: grid;
+}
+.form-group label {
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 12px;
+  padding-bottom: 5px;
+}
+.form-group input {
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid rgb(168, 167, 167);
+}
+input:focus {
+  outline: none;
+  border: 1px solid #2563eb;
+  box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.25);
+}
+
+.form-group.error input {
+  border-color: #e74c3c;
+}
+
+form button {
+  justify-self: start;
+}
+.form-access {
+  display: flex;
+  justify-content: start;
+  flex-direction: column;
+  gap: 2rem;
+}
+.form-access button {
+  align-self: flex-start;
+  color: white;
+  background-color: #596d48;
+  border: 1px solid #596d48;
+  font-size: 16px;
+  padding: 10px 30px;
+  font-weight: 600;
+
+  border-radius: 5px;
+  cursor: pointer;
+}
+.form-access span {
+  color: #596d48;
+  font-weight: 600;
+}

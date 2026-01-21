@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Sign-up Form</title>
+  </head>
+  <body>
+    <div class="main-container">
+      <div class="image-wrapper">
+        <div class="logo-container">
+          <img src="images/odin-logo.png" alt="" />
+          <h1>ODIN</h1>
+        </div>
+      </div>
+      <div class="form-wrapper">
+        <div class="header-text">
+          <h3>
+            This is not a real online service! You know you need something like
+            this in your life to help you realize your deepest dreams.
+          </h3>
+          <h3>Sign up <span class="italic">now</span> to get started.</h3>
+          <h3>You <span class="italic">know</span> you want to.</h3>
+        </div>
+
+        <form action="" id="signup-form" class="form-container">
+          <div class="form-header">
+            <h5>Let's do this!</h5>
+            <div class="form-groups">
+              <div class="form-group">
+                <label for="">First Name</label>
+                <input type="text" id="firstName" />
+              </div>
+              <div class="form-group">
+                <label for="">Last Name</label>
+                <input type="text" id="lastName" />
+              </div>
+              <div class="form-group">
+                <label for="">Email</label>
+                <input type="email" id="email" />
+              </div>
+              <div class="form-group">
+                <label for="">Phone Number</label>
+                <input type="number" id="phoneNumber" />
+              </div>
+              <div class="form-group">
+                <label for="">Password</label>
+                <input type="password" id="password" />
+              </div>
+              <div class="form-group">
+                <label for="">Confirm Password</label>
+                <input type="password" id="confirmPassword" />
+              </div>
+            </div>
+          </div>
+        </form>
+        <div class="form-access">
+          <button type="submit" form="signup-form">Create Account</button>
+          <p>Already have an account? <span>Log in</span></p>
+        </div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
